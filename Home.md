@@ -6,9 +6,13 @@
 
 ***
 
-`Relative layout -  Linear Layout - Vertical layout - Image View - Text View - Editor View - Button - Button Actions  - Card View - Scroll Bar `
+`Relative layout -  Linear Layout - Vertical layout - Image View - Text View - Editor View - Button - Button Actions  - Card View - Scroll Bar - Horizontal Scroll Bar - Circle Images - Card Views  `
+
+* `use Horizontal layout for setting items beside each other `
+* `use Vertical layout for settings items under each other `
+* `use combination of layouts like vertical and horizontal to arrange items `
 
 ```sh
-$ fifth project is like container of all previously mentioned items
+$ fifth project is like container of all previously mentioned items 
 ```
 
